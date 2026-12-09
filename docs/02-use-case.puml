@@ -1,0 +1,38 @@
+@startuml
+left to right direction
+actor "Department Focal Person" as Department
+actor "QS Coordinator" as Coordinator
+actor "Management Viewer" as Management
+rectangle "QS Dashboard Module" {
+  usecase "UC01: View ranking edition" as UC01
+  usecase "UC02: View indicator trend" as UC02
+  usecase "UC03: Submit departmental data" as UC03
+  usecase "UC04: Return a submission" as UC04
+  usecase "UC05: Correct and resubmit" as UC05
+  usecase "UC06: Approve a submission" as UC06
+  usecase "UC07: Sign in and sign out" as UC07
+  usecase "UC08: View indicator data owners" as UC08
+  usecase "UC09: Maintain published results" as UC09
+  usecase "UC10: View role home" as UC10
+}
+Department -- UC01
+Department -- UC02
+Department -- UC03
+Department -- UC05
+Department -- UC07
+Department -- UC08
+Department -- UC10
+Coordinator -- UC01
+Coordinator -- UC02
+Coordinator -- UC04
+Coordinator -- UC06
+Coordinator -- UC07
+Coordinator -- UC08
+Coordinator -- UC09
+Coordinator -- UC10
+Management -- UC01
+Management -- UC02
+Management -- UC07
+Management -- UC08
+Management -- UC10
+@enduml
